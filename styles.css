@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap');
 
 /* ============================================================
    1. Colour palette
@@ -19,7 +20,7 @@
 body {
   background-color: var(--page-background);
   color: var(--text-dark);
-  font-family: "Segoe UI", "Noto Sans", sans-serif;
+  font-family: "Segoe UI", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
   line-height: 1.6;
 }
 
