@@ -1,0 +1,46 @@
+---
+title: "Research"
+toc: true
+---
+
+## Research Overview
+
+My research focuses on Japanese language education,
+second language acquisition, and corpus linguistics,
+with particular interests in pedagogical grammar
+and learner language.
+
+## Research Interests
+
+- Japanese Language Education（日本語教育）
+- Pedagogical Grammar of Japanese（日本語教育文法）
+- Second Language Acquisition（第二言語習得）
+- Corpus Linguistics（コーパス言語学）
+- Learner Corpus Research（学習者コーパス研究）
+- Contrastive Interlanguage Analysis（対照的中間言語分析）
+
+## Current Research
+
+### Acquisition of Japanese Desiderative Expressions
+
+My doctoral research investigates the acquisition and
+use of Japanese desiderative expressions, particularly
+*-tai*（～たい）, by Chinese-speaking learners of Japanese.
+
+The research draws on two major learner corpora:
+
+- International Corpus of Japanese as a Second
+  Language (I-JAS)
+- Beijing Japanese Learner Corpus (B-JAS)
+
+Through cross-sectional and longitudinal analyses,
+I examine the development of grammatical and
+pragmatic competence in learners of Japanese.
+
+## Research Methodology
+
+- Learner corpus analysis
+- Contrastive Interlanguage Analysis (CIA)
+- Cross-sectional and longitudinal research
+- Quantitative and qualitative analysis
+- Statistical modelling using R

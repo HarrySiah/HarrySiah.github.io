@@ -1,0 +1,58 @@
+---
+title: "Curriculum Vitae"
+toc: true
+---
+
+## Personal Information
+
+**Name:** Jian Kher SIAH (Harry Siah / 謝正科)
+
+**Current Affiliation:**
+
+Graduate School of Language and Society,
+Hitotsubashi University, Japan
+
+## Education
+
+### Hitotsubashi University, Japan
+
+April 2024 – Present
+
+Doctoral Program
+
+Graduate School of Language and Society
+
+### Soochow University, Taiwan
+
+July 2018 – June 2022
+
+Master of Arts (M.A.)
+
+Department of Japanese Language and Cultures
+
+School of Foreign Languages and Cultures
+
+### Universiti Malaya, Malaysia
+
+August 2007 – October 2010
+
+Applied Chemistry
+
+Faculty of Science
+
+## Academic Employment
+
+### Tamkang University, Taiwan
+
+September 2022 – January 2023
+
+Part-time Lecturer
+
+Department of Japanese
+
+## Academic Achievements
+
+- [Publications](publications.qmd)
+- [Conference Presentations](presentations.qmd)
+- [Teaching Experience](teaching.qmd)
+- [Academic Activities](activities.qmd)

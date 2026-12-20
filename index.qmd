@@ -1,0 +1,68 @@
+
+---
+title: "Harry Siah"
+subtitle: |
+  謝正科
+
+  Doctoral Researcher
+
+  Hitotsubashi University
+
+image: images/profile.jpeg
+
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+
+  links:
+    - icon: mortarboard
+      text: researchmap
+      href: https://researchmap.jp/harrysiahjk
+
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/jian-kher-siah-786909110/
+
+    - icon: github
+      text: GitHub
+      href: https://github.com/HarrySiah
+
+toc: false
+---
+
+
+
+## Welcome
+
+I am a doctoral researcher at the Graduate School of Language
+and Society, Hitotsubashi University, Japan.
+
+My research focuses on Japanese language education, second
+language acquisition, and learner corpus research. I am
+particularly interested in how learners acquire and use Japanese
+across different communicative contexts, with an emphasis on
+cross-linguistic influence and pragmatic competence.
+
+## Research Interests
+
+- Japanese Language Education
+- Second Language Acquisition (SLA)
+- Learner Corpus Research (LCR)
+- Corpus Pragmatics
+- Contrastive Interlanguage Analysis (CIA)
+- Quantitative Approaches to Language Research
+
+## Current Research
+
+My doctoral research investigates the acquisition and use of
+Japanese desiderative expressions, particularly *-tai* (～たい),
+by Chinese-speaking learners of Japanese.
+
+Drawing on cross-sectional data from the International Corpus
+of Japanese as a Second Language (I-JAS) and longitudinal data
+from the Beijing Japanese Learner Corpus (B-JAS), my research
+examines learner language from both quantitative and
+qualitative perspectives.
+
+[Learn more about my research →](research.qmd)

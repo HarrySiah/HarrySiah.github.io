@@ -1,0 +1,56 @@
+
+# ============================================================
+# 1. Project configuration
+# ============================================================
+
+project:
+  type: website
+
+# ============================================================
+# 2. Website configuration
+# ============================================================
+
+website:
+  title: "Harry Siah"
+  description: "Personal academic website of Harry Siah"
+  search: true
+
+  navbar:
+    background: "#214E41"
+    foreground: "#FFFFFF"
+
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: presentations.qmd
+        text: Presentations
+      - href: teaching.qmd
+        text: Teaching
+      - href: activities.qmd
+        text: Academic Activities
+      - href: cv.qmd
+        text: CV
+      - href: contact.qmd
+        text: Contact
+
+  page-footer:
+    background: "#E3EDE7"
+    foreground: "#214E41"
+    center: "© Harry Siah · Built with Quarto"
+
+# ============================================================
+# 3. HTML formatting
+# ============================================================
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    fontsize: 1rem
+    linestretch: 1.6
+    linkcolor: "#214E41"
