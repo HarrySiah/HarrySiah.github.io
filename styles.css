@@ -1,0 +1,106 @@
+
+/* ============================================================
+   1. Colour palette
+   ============================================================ */
+
+:root {
+  --forest-green: #214E41;
+  --secondary-green: #648D7B;
+  --light-green: #E3EDE7;
+  --page-background: #FAFCFA;
+  --text-dark: #303A35;
+}
+
+
+/* ============================================================
+   2. General appearance
+   ============================================================ */
+
+body {
+  background-color: var(--page-background);
+  color: var(--text-dark);
+  font-family: "Segoe UI", "Noto Sans", sans-serif;
+  line-height: 1.6;
+}
+
+
+/* ============================================================
+   3. Headings
+   ============================================================ */
+
+h1, h2, h3, h4 {
+  color: var(--forest-green);
+  font-weight: 600;
+}
+
+h2 {
+  border-bottom: 1px solid #D5E3DB;
+  padding-bottom: 0.4em;
+  margin-top: 1.8em;
+}
+
+
+/* ============================================================
+   4. Navigation bar
+   ============================================================ */
+
+.navbar {
+  background-color: var(--forest-green) !important;
+}
+
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.navbar .nav-link {
+  color: #FFFFFF !important;
+}
+
+.navbar .nav-link:hover {
+  color: #C6DED1 !important;
+}
+
+
+/* ============================================================
+   5. Hyperlinks
+   ============================================================ */
+
+a {
+  color: var(--forest-green);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--secondary-green);
+  text-decoration: underline;
+}
+
+
+/* ============================================================
+   6. Academic profile
+   ============================================================ */
+
+.about-image {
+  border: 4px solid var(--light-green);
+}
+
+.about-link {
+  border-color: var(--secondary-green) !important;
+  color: var(--forest-green) !important;
+  border-radius: 5px !important;
+}
+
+.about-link:hover {
+  background-color: var(--light-green);
+}
+
+
+/* ============================================================
+   7. Footer
+   ============================================================ */
+
+.nav-footer {
+  background-color: var(--light-green);
+  color: var(--forest-green);
+}
