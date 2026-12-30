@@ -5,6 +5,9 @@
 
 project:
   type: website
+  resources:
+    - gallery.js
+    - "images/gallery/*.webp"
 
 # ============================================================
 # 2. Website configuration

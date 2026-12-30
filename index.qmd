@@ -77,3 +77,16 @@ examines learner language from both quantitative and
 qualitative perspectives.
 
 [Learn more about my research →](research.qmd)
+
+## Through My Lens
+
+```{=html}
+<div class="photo-gallery">
+    <img id="random-photo" alt="A photograph from my personal collection">
+
+    <p>Refresh the page to discover another photograph.</p>
+    <p>All photographs © Harry Siah.</p>
+</div>
+
+<script src="gallery.js"></script>
+```
