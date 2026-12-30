@@ -105,3 +105,26 @@ a:hover {
   background-color: var(--light-green);
   color: var(--forest-green);
 }
+
+/* ============================================================
+   8. Through My Lens - Photo Gallery
+   ============================================================ */
+
+.photo-gallery {
+    text-align: center;
+    margin: 20px auto;
+}
+
+#random-photo {
+    width: 100%;
+    max-width: 500px;
+    height: 350px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.photo-gallery p {
+    font-size: 0.85rem;
+    color: #777777;
+    margin: 5px 0;
+}
